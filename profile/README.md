@@ -2,7 +2,7 @@
 <!-- modified-by: claude-code -->
 # Syrixa
 
-Nedex builds Arabic-first SaaS products for the MENA region.
+Syrixa builds Arabic-first SaaS products for the MENA region.
 
 ## Stack
 
